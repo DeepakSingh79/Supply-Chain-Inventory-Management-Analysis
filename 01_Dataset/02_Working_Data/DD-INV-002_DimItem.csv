@@ -1,0 +1,689 @@
+ItemCode,ItemName,EntityCode,ItemType,Category,UnitOfMeasure,SupplierCode,ShelfLifeDays
+R01-001,Fresh produce - item 001,RET,Goods for resale,Fresh produce,each,SUP0001,7
+R01-002,Fresh produce - item 002,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-003,Fresh produce - item 003,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-004,Fresh produce - item 004,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-005,Fresh produce - item 005,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-006,Fresh produce - item 006,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-007,Fresh produce - item 007,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-008,Fresh produce - item 008,RET,Goods for resale,Fresh produce,each,SUP0001,7
+R01-009,Fresh produce - item 009,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-010,Fresh produce - item 010,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-011,Fresh produce - item 011,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-012,Fresh produce - item 012,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-013,Fresh produce - item 013,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-014,Fresh produce - item 014,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-015,Fresh produce - item 015,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-016,Fresh produce - item 016,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-017,Fresh produce - item 017,RET,Goods for resale,Fresh produce,each,SUP0004,7
+R01-018,Fresh produce - item 018,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-019,Fresh produce - item 019,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-020,Fresh produce - item 020,RET,Goods for resale,Fresh produce,each,SUP0004,7
+R01-021,Fresh produce - item 021,RET,Goods for resale,Fresh produce,each,SUP0001,7
+R01-022,Fresh produce - item 022,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-023,Fresh produce - item 023,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-024,Fresh produce - item 024,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-025,Fresh produce - item 025,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-026,Fresh produce - item 026,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-027,Fresh produce - item 027,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-028,Fresh produce - item 028,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-029,Fresh produce - item 029,RET,Goods for resale,Fresh produce,each,SUP0004,7
+R01-030,Fresh produce - item 030,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-031,Fresh produce - item 031,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-032,Fresh produce - item 032,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-033,Fresh produce - item 033,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-034,Fresh produce - item 034,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-035,Fresh produce - item 035,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-036,Fresh produce - item 036,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-037,Fresh produce - item 037,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-038,Fresh produce - item 038,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-039,Fresh produce - item 039,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R01-040,Fresh produce - item 040,RET,Goods for resale,Fresh produce,each,SUP0002,7
+R02-001,Meat and poultry - item 001,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-002,Meat and poultry - item 002,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-003,Meat and poultry - item 003,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-004,Meat and poultry - item 004,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-005,Meat and poultry - item 005,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-006,Meat and poultry - item 006,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-007,Meat and poultry - item 007,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-008,Meat and poultry - item 008,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-009,Meat and poultry - item 009,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-010,Meat and poultry - item 010,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-011,Meat and poultry - item 011,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-012,Meat and poultry - item 012,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-013,Meat and poultry - item 013,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-014,Meat and poultry - item 014,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-015,Meat and poultry - item 015,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-016,Meat and poultry - item 016,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-017,Meat and poultry - item 017,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-018,Meat and poultry - item 018,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-019,Meat and poultry - item 019,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-020,Meat and poultry - item 020,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-021,Meat and poultry - item 021,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-022,Meat and poultry - item 022,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-023,Meat and poultry - item 023,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-024,Meat and poultry - item 024,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-025,Meat and poultry - item 025,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-026,Meat and poultry - item 026,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-027,Meat and poultry - item 027,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-028,Meat and poultry - item 028,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-029,Meat and poultry - item 029,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-030,Meat and poultry - item 030,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-031,Meat and poultry - item 031,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-032,Meat and poultry - item 032,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-033,Meat and poultry - item 033,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-034,Meat and poultry - item 034,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-035,Meat and poultry - item 035,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-036,Meat and poultry - item 036,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-037,Meat and poultry - item 037,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-038,Meat and poultry - item 038,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-039,Meat and poultry - item 039,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R02-040,Meat and poultry - item 040,RET,Goods for resale,Meat and poultry,each,SUP0006,10
+R03-001,Dairy and eggs - item 001,RET,Goods for resale,Dairy and eggs,each,SUP0009,21
+R03-002,Dairy and eggs - item 002,RET,Goods for resale,Dairy and eggs,each,SUP0011,21
+R03-003,Dairy and eggs - item 003,RET,Goods for resale,Dairy and eggs,each,SUP0009,21
+R03-004,Dairy and eggs - item 004,RET,Goods for resale,Dairy and eggs,each,SUP0009,21
+R03-005,Dairy and eggs - item 005,RET,Goods for resale,Dairy and eggs,each,SUP0011,21
+R03-006,Dairy and eggs - item 006,RET,Goods for resale,Dairy and eggs,each,SUP0009,21
+R03-007,Dairy and eggs - item 007,RET,Goods for resale,Dairy and eggs,each,SUP0011,21
+R03-008,Dairy and eggs - item 008,RET,Goods for resale,Dairy and eggs,each,SUP0009,21
+R03-009,Dairy and eggs - item 009,RET,Goods for resale,Dairy and eggs,each,SUP0011,21
+R03-010,Dairy and eggs - item 010,RET,Goods for resale,Dairy and eggs,each,SUP0009,21
+R03-011,Dairy and eggs - item 011,RET,Goods for resale,Dairy and eggs,each,SUP0011,21
+R03-012,Dairy and eggs - item 012,RET,Goods for resale,Dairy and eggs,each,SUP0011,21
+R03-013,Dairy and eggs - item 013,RET,Goods for resale,Dairy and eggs,each,SUP0009,21
+R03-014,Dairy and eggs - item 014,RET,Goods for resale,Dairy and eggs,each,SUP0009,21
+R03-015,Dairy and eggs - item 015,RET,Goods for resale,Dairy and eggs,each,SUP0009,21
+R03-016,Dairy and eggs - item 016,RET,Goods for resale,Dairy and eggs,each,SUP0010,21
+R03-017,Dairy and eggs - item 017,RET,Goods for resale,Dairy and eggs,each,SUP0009,21
+R03-018,Dairy and eggs - item 018,RET,Goods for resale,Dairy and eggs,each,SUP0011,21
+R03-019,Dairy and eggs - item 019,RET,Goods for resale,Dairy and eggs,each,SUP0011,21
+R03-020,Dairy and eggs - item 020,RET,Goods for resale,Dairy and eggs,each,SUP0011,21
+R03-021,Dairy and eggs - item 021,RET,Goods for resale,Dairy and eggs,each,SUP0009,21
+R03-022,Dairy and eggs - item 022,RET,Goods for resale,Dairy and eggs,each,SUP0011,21
+R03-023,Dairy and eggs - item 023,RET,Goods for resale,Dairy and eggs,each,SUP0009,21
+R03-024,Dairy and eggs - item 024,RET,Goods for resale,Dairy and eggs,each,SUP0011,21
+R03-025,Dairy and eggs - item 025,RET,Goods for resale,Dairy and eggs,each,SUP0009,21
+R03-026,Dairy and eggs - item 026,RET,Goods for resale,Dairy and eggs,each,SUP0009,21
+R03-027,Dairy and eggs - item 027,RET,Goods for resale,Dairy and eggs,each,SUP0009,21
+R03-028,Dairy and eggs - item 028,RET,Goods for resale,Dairy and eggs,each,SUP0009,21
+R03-029,Dairy and eggs - item 029,RET,Goods for resale,Dairy and eggs,each,SUP0009,21
+R03-030,Dairy and eggs - item 030,RET,Goods for resale,Dairy and eggs,each,SUP0009,21
+R03-031,Dairy and eggs - item 031,RET,Goods for resale,Dairy and eggs,each,SUP0011,21
+R03-032,Dairy and eggs - item 032,RET,Goods for resale,Dairy and eggs,each,SUP0009,21
+R03-033,Dairy and eggs - item 033,RET,Goods for resale,Dairy and eggs,each,SUP0011,21
+R03-034,Dairy and eggs - item 034,RET,Goods for resale,Dairy and eggs,each,SUP0011,21
+R03-035,Dairy and eggs - item 035,RET,Goods for resale,Dairy and eggs,each,SUP0009,21
+R03-036,Dairy and eggs - item 036,RET,Goods for resale,Dairy and eggs,each,SUP0009,21
+R03-037,Dairy and eggs - item 037,RET,Goods for resale,Dairy and eggs,each,SUP0011,21
+R03-038,Dairy and eggs - item 038,RET,Goods for resale,Dairy and eggs,each,SUP0009,21
+R03-039,Dairy and eggs - item 039,RET,Goods for resale,Dairy and eggs,each,SUP0009,21
+R03-040,Dairy and eggs - item 040,RET,Goods for resale,Dairy and eggs,each,SUP0009,21
+R04-001,Bakery - item 001,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-002,Bakery - item 002,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-003,Bakery - item 003,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-004,Bakery - item 004,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-005,Bakery - item 005,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-006,Bakery - item 006,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-007,Bakery - item 007,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-008,Bakery - item 008,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-009,Bakery - item 009,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-010,Bakery - item 010,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-011,Bakery - item 011,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-012,Bakery - item 012,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-013,Bakery - item 013,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-014,Bakery - item 014,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-015,Bakery - item 015,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-016,Bakery - item 016,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-017,Bakery - item 017,RET,Goods for resale,Bakery,each,SUP0013,4
+R04-018,Bakery - item 018,RET,Goods for resale,Bakery,each,SUP0015,4
+R04-019,Bakery - item 019,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-020,Bakery - item 020,RET,Goods for resale,Bakery,each,SUP0016,4
+R04-021,Bakery - item 021,RET,Goods for resale,Bakery,each,SUP0015,4
+R04-022,Bakery - item 022,RET,Goods for resale,Bakery,each,SUP0013,4
+R04-023,Bakery - item 023,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-024,Bakery - item 024,RET,Goods for resale,Bakery,each,SUP0016,4
+R04-025,Bakery - item 025,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-026,Bakery - item 026,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-027,Bakery - item 027,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-028,Bakery - item 028,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-029,Bakery - item 029,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-030,Bakery - item 030,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-031,Bakery - item 031,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-032,Bakery - item 032,RET,Goods for resale,Bakery,each,SUP0016,4
+R04-033,Bakery - item 033,RET,Goods for resale,Bakery,each,SUP0015,4
+R04-034,Bakery - item 034,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-035,Bakery - item 035,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-036,Bakery - item 036,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-037,Bakery - item 037,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-038,Bakery - item 038,RET,Goods for resale,Bakery,each,SUP0016,4
+R04-039,Bakery - item 039,RET,Goods for resale,Bakery,each,SUP0014,4
+R04-040,Bakery - item 040,RET,Goods for resale,Bakery,each,SUP0016,4
+R05-001,Frozen food - item 001,RET,Goods for resale,Frozen food,each,SUP0020,270
+R05-002,Frozen food - item 002,RET,Goods for resale,Frozen food,each,SUP0019,270
+R05-003,Frozen food - item 003,RET,Goods for resale,Frozen food,each,SUP0020,270
+R05-004,Frozen food - item 004,RET,Goods for resale,Frozen food,each,SUP0020,270
+R05-005,Frozen food - item 005,RET,Goods for resale,Frozen food,each,SUP0020,270
+R05-006,Frozen food - item 006,RET,Goods for resale,Frozen food,each,SUP0020,270
+R05-007,Frozen food - item 007,RET,Goods for resale,Frozen food,each,SUP0020,270
+R05-008,Frozen food - item 008,RET,Goods for resale,Frozen food,each,SUP0019,270
+R05-009,Frozen food - item 009,RET,Goods for resale,Frozen food,each,SUP0019,270
+R05-010,Frozen food - item 010,RET,Goods for resale,Frozen food,each,SUP0019,270
+R05-011,Frozen food - item 011,RET,Goods for resale,Frozen food,each,SUP0020,270
+R05-012,Frozen food - item 012,RET,Goods for resale,Frozen food,each,SUP0019,270
+R05-013,Frozen food - item 013,RET,Goods for resale,Frozen food,each,SUP0019,270
+R05-014,Frozen food - item 014,RET,Goods for resale,Frozen food,each,SUP0020,270
+R05-015,Frozen food - item 015,RET,Goods for resale,Frozen food,each,SUP0020,270
+R05-016,Frozen food - item 016,RET,Goods for resale,Frozen food,each,SUP0020,270
+R05-017,Frozen food - item 017,RET,Goods for resale,Frozen food,each,SUP0020,270
+R05-018,Frozen food - item 018,RET,Goods for resale,Frozen food,each,SUP0020,270
+R05-019,Frozen food - item 019,RET,Goods for resale,Frozen food,each,SUP0019,270
+R05-020,Frozen food - item 020,RET,Goods for resale,Frozen food,each,SUP0020,270
+R05-021,Frozen food - item 021,RET,Goods for resale,Frozen food,each,SUP0019,270
+R05-022,Frozen food - item 022,RET,Goods for resale,Frozen food,each,SUP0019,270
+R05-023,Frozen food - item 023,RET,Goods for resale,Frozen food,each,SUP0020,270
+R05-024,Frozen food - item 024,RET,Goods for resale,Frozen food,each,SUP0019,270
+R05-025,Frozen food - item 025,RET,Goods for resale,Frozen food,each,SUP0020,270
+R05-026,Frozen food - item 026,RET,Goods for resale,Frozen food,each,SUP0020,270
+R05-027,Frozen food - item 027,RET,Goods for resale,Frozen food,each,SUP0020,270
+R05-028,Frozen food - item 028,RET,Goods for resale,Frozen food,each,SUP0020,270
+R05-029,Frozen food - item 029,RET,Goods for resale,Frozen food,each,SUP0020,270
+R05-030,Frozen food - item 030,RET,Goods for resale,Frozen food,each,SUP0020,270
+R05-031,Frozen food - item 031,RET,Goods for resale,Frozen food,each,SUP0020,270
+R05-032,Frozen food - item 032,RET,Goods for resale,Frozen food,each,SUP0020,270
+R05-033,Frozen food - item 033,RET,Goods for resale,Frozen food,each,SUP0020,270
+R05-034,Frozen food - item 034,RET,Goods for resale,Frozen food,each,SUP0019,270
+R05-035,Frozen food - item 035,RET,Goods for resale,Frozen food,each,SUP0019,270
+R05-036,Frozen food - item 036,RET,Goods for resale,Frozen food,each,SUP0020,270
+R05-037,Frozen food - item 037,RET,Goods for resale,Frozen food,each,SUP0019,270
+R05-038,Frozen food - item 038,RET,Goods for resale,Frozen food,each,SUP0020,270
+R05-039,Frozen food - item 039,RET,Goods for resale,Frozen food,each,SUP0019,270
+R05-040,Frozen food - item 040,RET,Goods for resale,Frozen food,each,SUP0020,270
+R06-001,Rice and staples - item 001,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-002,Rice and staples - item 002,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-003,Rice and staples - item 003,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-004,Rice and staples - item 004,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-005,Rice and staples - item 005,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-006,Rice and staples - item 006,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-007,Rice and staples - item 007,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-008,Rice and staples - item 008,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-009,Rice and staples - item 009,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-010,Rice and staples - item 010,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-011,Rice and staples - item 011,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-012,Rice and staples - item 012,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-013,Rice and staples - item 013,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-014,Rice and staples - item 014,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-015,Rice and staples - item 015,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-016,Rice and staples - item 016,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-017,Rice and staples - item 017,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-018,Rice and staples - item 018,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-019,Rice and staples - item 019,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-020,Rice and staples - item 020,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-021,Rice and staples - item 021,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-022,Rice and staples - item 022,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-023,Rice and staples - item 023,RET,Goods for resale,Rice and staples,each,SUP0024,540
+R06-024,Rice and staples - item 024,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-025,Rice and staples - item 025,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-026,Rice and staples - item 026,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-027,Rice and staples - item 027,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-028,Rice and staples - item 028,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-029,Rice and staples - item 029,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-030,Rice and staples - item 030,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-031,Rice and staples - item 031,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-032,Rice and staples - item 032,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-033,Rice and staples - item 033,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-034,Rice and staples - item 034,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-035,Rice and staples - item 035,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-036,Rice and staples - item 036,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-037,Rice and staples - item 037,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-038,Rice and staples - item 038,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-039,Rice and staples - item 039,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R06-040,Rice and staples - item 040,RET,Goods for resale,Rice and staples,each,SUP0021,540
+R07-001,Canned and packaged - item 001,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-002,Canned and packaged - item 002,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-003,Canned and packaged - item 003,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-004,Canned and packaged - item 004,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-005,Canned and packaged - item 005,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-006,Canned and packaged - item 006,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-007,Canned and packaged - item 007,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-008,Canned and packaged - item 008,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-009,Canned and packaged - item 009,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-010,Canned and packaged - item 010,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-011,Canned and packaged - item 011,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-012,Canned and packaged - item 012,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-013,Canned and packaged - item 013,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-014,Canned and packaged - item 014,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-015,Canned and packaged - item 015,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-016,Canned and packaged - item 016,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-017,Canned and packaged - item 017,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-018,Canned and packaged - item 018,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-019,Canned and packaged - item 019,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-020,Canned and packaged - item 020,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-021,Canned and packaged - item 021,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-022,Canned and packaged - item 022,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-023,Canned and packaged - item 023,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-024,Canned and packaged - item 024,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-025,Canned and packaged - item 025,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-026,Canned and packaged - item 026,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-027,Canned and packaged - item 027,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-028,Canned and packaged - item 028,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-029,Canned and packaged - item 029,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-030,Canned and packaged - item 030,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-031,Canned and packaged - item 031,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-032,Canned and packaged - item 032,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-033,Canned and packaged - item 033,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-034,Canned and packaged - item 034,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-035,Canned and packaged - item 035,RET,Goods for resale,Canned and packaged,each,SUP0026,720
+R07-036,Canned and packaged - item 036,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-037,Canned and packaged - item 037,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-038,Canned and packaged - item 038,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-039,Canned and packaged - item 039,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R07-040,Canned and packaged - item 040,RET,Goods for resale,Canned and packaged,each,SUP0028,720
+R08-001,Beverages - item 001,RET,Goods for resale,Beverages,each,SUP0032,365
+R08-002,Beverages - item 002,RET,Goods for resale,Beverages,each,SUP0032,365
+R08-003,Beverages - item 003,RET,Goods for resale,Beverages,each,SUP0031,365
+R08-004,Beverages - item 004,RET,Goods for resale,Beverages,each,SUP0032,365
+R08-005,Beverages - item 005,RET,Goods for resale,Beverages,each,SUP0031,365
+R08-006,Beverages - item 006,RET,Goods for resale,Beverages,each,SUP0031,365
+R08-007,Beverages - item 007,RET,Goods for resale,Beverages,each,SUP0031,365
+R08-008,Beverages - item 008,RET,Goods for resale,Beverages,each,SUP0031,365
+R08-009,Beverages - item 009,RET,Goods for resale,Beverages,each,SUP0031,365
+R08-010,Beverages - item 010,RET,Goods for resale,Beverages,each,SUP0029,365
+R08-011,Beverages - item 011,RET,Goods for resale,Beverages,each,SUP0029,365
+R08-012,Beverages - item 012,RET,Goods for resale,Beverages,each,SUP0032,365
+R08-013,Beverages - item 013,RET,Goods for resale,Beverages,each,SUP0031,365
+R08-014,Beverages - item 014,RET,Goods for resale,Beverages,each,SUP0029,365
+R08-015,Beverages - item 015,RET,Goods for resale,Beverages,each,SUP0032,365
+R08-016,Beverages - item 016,RET,Goods for resale,Beverages,each,SUP0029,365
+R08-017,Beverages - item 017,RET,Goods for resale,Beverages,each,SUP0032,365
+R08-018,Beverages - item 018,RET,Goods for resale,Beverages,each,SUP0029,365
+R08-019,Beverages - item 019,RET,Goods for resale,Beverages,each,SUP0029,365
+R08-020,Beverages - item 020,RET,Goods for resale,Beverages,each,SUP0031,365
+R08-021,Beverages - item 021,RET,Goods for resale,Beverages,each,SUP0032,365
+R08-022,Beverages - item 022,RET,Goods for resale,Beverages,each,SUP0029,365
+R08-023,Beverages - item 023,RET,Goods for resale,Beverages,each,SUP0029,365
+R08-024,Beverages - item 024,RET,Goods for resale,Beverages,each,SUP0029,365
+R08-025,Beverages - item 025,RET,Goods for resale,Beverages,each,SUP0032,365
+R08-026,Beverages - item 026,RET,Goods for resale,Beverages,each,SUP0029,365
+R08-027,Beverages - item 027,RET,Goods for resale,Beverages,each,SUP0032,365
+R08-028,Beverages - item 028,RET,Goods for resale,Beverages,each,SUP0029,365
+R08-029,Beverages - item 029,RET,Goods for resale,Beverages,each,SUP0031,365
+R08-030,Beverages - item 030,RET,Goods for resale,Beverages,each,SUP0029,365
+R08-031,Beverages - item 031,RET,Goods for resale,Beverages,each,SUP0029,365
+R08-032,Beverages - item 032,RET,Goods for resale,Beverages,each,SUP0032,365
+R08-033,Beverages - item 033,RET,Goods for resale,Beverages,each,SUP0029,365
+R08-034,Beverages - item 034,RET,Goods for resale,Beverages,each,SUP0029,365
+R08-035,Beverages - item 035,RET,Goods for resale,Beverages,each,SUP0029,365
+R08-036,Beverages - item 036,RET,Goods for resale,Beverages,each,SUP0029,365
+R08-037,Beverages - item 037,RET,Goods for resale,Beverages,each,SUP0032,365
+R08-038,Beverages - item 038,RET,Goods for resale,Beverages,each,SUP0029,365
+R08-039,Beverages - item 039,RET,Goods for resale,Beverages,each,SUP0029,365
+R08-040,Beverages - item 040,RET,Goods for resale,Beverages,each,SUP0032,365
+R09-001,Snacks and confectionery - item 001,RET,Goods for resale,Snacks and confectionery,each,SUP0033,270
+R09-002,Snacks and confectionery - item 002,RET,Goods for resale,Snacks and confectionery,each,SUP0035,270
+R09-003,Snacks and confectionery - item 003,RET,Goods for resale,Snacks and confectionery,each,SUP0035,270
+R09-004,Snacks and confectionery - item 004,RET,Goods for resale,Snacks and confectionery,each,SUP0033,270
+R09-005,Snacks and confectionery - item 005,RET,Goods for resale,Snacks and confectionery,each,SUP0035,270
+R09-006,Snacks and confectionery - item 006,RET,Goods for resale,Snacks and confectionery,each,SUP0033,270
+R09-007,Snacks and confectionery - item 007,RET,Goods for resale,Snacks and confectionery,each,SUP0033,270
+R09-008,Snacks and confectionery - item 008,RET,Goods for resale,Snacks and confectionery,each,SUP0035,270
+R09-009,Snacks and confectionery - item 009,RET,Goods for resale,Snacks and confectionery,each,SUP0033,270
+R09-010,Snacks and confectionery - item 010,RET,Goods for resale,Snacks and confectionery,each,SUP0035,270
+R09-011,Snacks and confectionery - item 011,RET,Goods for resale,Snacks and confectionery,each,SUP0035,270
+R09-012,Snacks and confectionery - item 012,RET,Goods for resale,Snacks and confectionery,each,SUP0033,270
+R09-013,Snacks and confectionery - item 013,RET,Goods for resale,Snacks and confectionery,each,SUP0033,270
+R09-014,Snacks and confectionery - item 014,RET,Goods for resale,Snacks and confectionery,each,SUP0033,270
+R09-015,Snacks and confectionery - item 015,RET,Goods for resale,Snacks and confectionery,each,SUP0035,270
+R09-016,Snacks and confectionery - item 016,RET,Goods for resale,Snacks and confectionery,each,SUP0035,270
+R09-017,Snacks and confectionery - item 017,RET,Goods for resale,Snacks and confectionery,each,SUP0035,270
+R09-018,Snacks and confectionery - item 018,RET,Goods for resale,Snacks and confectionery,each,SUP0033,270
+R09-019,Snacks and confectionery - item 019,RET,Goods for resale,Snacks and confectionery,each,SUP0035,270
+R09-020,Snacks and confectionery - item 020,RET,Goods for resale,Snacks and confectionery,each,SUP0033,270
+R09-021,Snacks and confectionery - item 021,RET,Goods for resale,Snacks and confectionery,each,SUP0035,270
+R09-022,Snacks and confectionery - item 022,RET,Goods for resale,Snacks and confectionery,each,SUP0035,270
+R09-023,Snacks and confectionery - item 023,RET,Goods for resale,Snacks and confectionery,each,SUP0035,270
+R09-024,Snacks and confectionery - item 024,RET,Goods for resale,Snacks and confectionery,each,SUP0033,270
+R09-025,Snacks and confectionery - item 025,RET,Goods for resale,Snacks and confectionery,each,SUP0033,270
+R09-026,Snacks and confectionery - item 026,RET,Goods for resale,Snacks and confectionery,each,SUP0033,270
+R09-027,Snacks and confectionery - item 027,RET,Goods for resale,Snacks and confectionery,each,SUP0035,270
+R09-028,Snacks and confectionery - item 028,RET,Goods for resale,Snacks and confectionery,each,SUP0035,270
+R09-029,Snacks and confectionery - item 029,RET,Goods for resale,Snacks and confectionery,each,SUP0035,270
+R09-030,Snacks and confectionery - item 030,RET,Goods for resale,Snacks and confectionery,each,SUP0035,270
+R09-031,Snacks and confectionery - item 031,RET,Goods for resale,Snacks and confectionery,each,SUP0034,270
+R09-032,Snacks and confectionery - item 032,RET,Goods for resale,Snacks and confectionery,each,SUP0033,270
+R09-033,Snacks and confectionery - item 033,RET,Goods for resale,Snacks and confectionery,each,SUP0033,270
+R09-034,Snacks and confectionery - item 034,RET,Goods for resale,Snacks and confectionery,each,SUP0035,270
+R09-035,Snacks and confectionery - item 035,RET,Goods for resale,Snacks and confectionery,each,SUP0033,270
+R09-036,Snacks and confectionery - item 036,RET,Goods for resale,Snacks and confectionery,each,SUP0035,270
+R09-037,Snacks and confectionery - item 037,RET,Goods for resale,Snacks and confectionery,each,SUP0035,270
+R09-038,Snacks and confectionery - item 038,RET,Goods for resale,Snacks and confectionery,each,SUP0036,270
+R09-039,Snacks and confectionery - item 039,RET,Goods for resale,Snacks and confectionery,each,SUP0035,270
+R09-040,Snacks and confectionery - item 040,RET,Goods for resale,Snacks and confectionery,each,SUP0035,270
+R10-001,Breakfast and spreads - item 001,RET,Goods for resale,Breakfast and spreads,each,SUP0039,365
+R10-002,Breakfast and spreads - item 002,RET,Goods for resale,Breakfast and spreads,each,SUP0038,365
+R10-003,Breakfast and spreads - item 003,RET,Goods for resale,Breakfast and spreads,each,SUP0038,365
+R10-004,Breakfast and spreads - item 004,RET,Goods for resale,Breakfast and spreads,each,SUP0038,365
+R10-005,Breakfast and spreads - item 005,RET,Goods for resale,Breakfast and spreads,each,SUP0038,365
+R10-006,Breakfast and spreads - item 006,RET,Goods for resale,Breakfast and spreads,each,SUP0038,365
+R10-007,Breakfast and spreads - item 007,RET,Goods for resale,Breakfast and spreads,each,SUP0038,365
+R10-008,Breakfast and spreads - item 008,RET,Goods for resale,Breakfast and spreads,each,SUP0040,365
+R10-009,Breakfast and spreads - item 009,RET,Goods for resale,Breakfast and spreads,each,SUP0038,365
+R10-010,Breakfast and spreads - item 010,RET,Goods for resale,Breakfast and spreads,each,SUP0038,365
+R10-011,Breakfast and spreads - item 011,RET,Goods for resale,Breakfast and spreads,each,SUP0038,365
+R10-012,Breakfast and spreads - item 012,RET,Goods for resale,Breakfast and spreads,each,SUP0039,365
+R10-013,Breakfast and spreads - item 013,RET,Goods for resale,Breakfast and spreads,each,SUP0038,365
+R10-014,Breakfast and spreads - item 014,RET,Goods for resale,Breakfast and spreads,each,SUP0039,365
+R10-015,Breakfast and spreads - item 015,RET,Goods for resale,Breakfast and spreads,each,SUP0038,365
+R10-016,Breakfast and spreads - item 016,RET,Goods for resale,Breakfast and spreads,each,SUP0040,365
+R10-017,Breakfast and spreads - item 017,RET,Goods for resale,Breakfast and spreads,each,SUP0040,365
+R10-018,Breakfast and spreads - item 018,RET,Goods for resale,Breakfast and spreads,each,SUP0040,365
+R10-019,Breakfast and spreads - item 019,RET,Goods for resale,Breakfast and spreads,each,SUP0038,365
+R10-020,Breakfast and spreads - item 020,RET,Goods for resale,Breakfast and spreads,each,SUP0040,365
+R10-021,Breakfast and spreads - item 021,RET,Goods for resale,Breakfast and spreads,each,SUP0038,365
+R10-022,Breakfast and spreads - item 022,RET,Goods for resale,Breakfast and spreads,each,SUP0040,365
+R10-023,Breakfast and spreads - item 023,RET,Goods for resale,Breakfast and spreads,each,SUP0040,365
+R10-024,Breakfast and spreads - item 024,RET,Goods for resale,Breakfast and spreads,each,SUP0038,365
+R10-025,Breakfast and spreads - item 025,RET,Goods for resale,Breakfast and spreads,each,SUP0038,365
+R10-026,Breakfast and spreads - item 026,RET,Goods for resale,Breakfast and spreads,each,SUP0038,365
+R10-027,Breakfast and spreads - item 027,RET,Goods for resale,Breakfast and spreads,each,SUP0038,365
+R10-028,Breakfast and spreads - item 028,RET,Goods for resale,Breakfast and spreads,each,SUP0038,365
+R10-029,Breakfast and spreads - item 029,RET,Goods for resale,Breakfast and spreads,each,SUP0040,365
+R10-030,Breakfast and spreads - item 030,RET,Goods for resale,Breakfast and spreads,each,SUP0038,365
+R10-031,Breakfast and spreads - item 031,RET,Goods for resale,Breakfast and spreads,each,SUP0040,365
+R10-032,Breakfast and spreads - item 032,RET,Goods for resale,Breakfast and spreads,each,SUP0040,365
+R10-033,Breakfast and spreads - item 033,RET,Goods for resale,Breakfast and spreads,each,SUP0040,365
+R10-034,Breakfast and spreads - item 034,RET,Goods for resale,Breakfast and spreads,each,SUP0038,365
+R10-035,Breakfast and spreads - item 035,RET,Goods for resale,Breakfast and spreads,each,SUP0038,365
+R10-036,Breakfast and spreads - item 036,RET,Goods for resale,Breakfast and spreads,each,SUP0039,365
+R10-037,Breakfast and spreads - item 037,RET,Goods for resale,Breakfast and spreads,each,SUP0040,365
+R10-038,Breakfast and spreads - item 038,RET,Goods for resale,Breakfast and spreads,each,SUP0038,365
+R10-039,Breakfast and spreads - item 039,RET,Goods for resale,Breakfast and spreads,each,SUP0040,365
+R10-040,Breakfast and spreads - item 040,RET,Goods for resale,Breakfast and spreads,each,SUP0040,365
+R11-001,Household cleaning - item 001,RET,Goods for resale,Household cleaning,each,SUP0043,
+R11-002,Household cleaning - item 002,RET,Goods for resale,Household cleaning,each,SUP0043,
+R11-003,Household cleaning - item 003,RET,Goods for resale,Household cleaning,each,SUP0044,
+R11-004,Household cleaning - item 004,RET,Goods for resale,Household cleaning,each,SUP0044,
+R11-005,Household cleaning - item 005,RET,Goods for resale,Household cleaning,each,SUP0041,
+R11-006,Household cleaning - item 006,RET,Goods for resale,Household cleaning,each,SUP0043,
+R11-007,Household cleaning - item 007,RET,Goods for resale,Household cleaning,each,SUP0043,
+R11-008,Household cleaning - item 008,RET,Goods for resale,Household cleaning,each,SUP0041,
+R11-009,Household cleaning - item 009,RET,Goods for resale,Household cleaning,each,SUP0042,
+R11-010,Household cleaning - item 010,RET,Goods for resale,Household cleaning,each,SUP0043,
+R11-011,Household cleaning - item 011,RET,Goods for resale,Household cleaning,each,SUP0042,
+R11-012,Household cleaning - item 012,RET,Goods for resale,Household cleaning,each,SUP0043,
+R11-013,Household cleaning - item 013,RET,Goods for resale,Household cleaning,each,SUP0044,
+R11-014,Household cleaning - item 014,RET,Goods for resale,Household cleaning,each,SUP0042,
+R11-015,Household cleaning - item 015,RET,Goods for resale,Household cleaning,each,SUP0042,
+R11-016,Household cleaning - item 016,RET,Goods for resale,Household cleaning,each,SUP0044,
+R11-017,Household cleaning - item 017,RET,Goods for resale,Household cleaning,each,SUP0042,
+R11-018,Household cleaning - item 018,RET,Goods for resale,Household cleaning,each,SUP0042,
+R11-019,Household cleaning - item 019,RET,Goods for resale,Household cleaning,each,SUP0044,
+R11-020,Household cleaning - item 020,RET,Goods for resale,Household cleaning,each,SUP0044,
+R11-021,Household cleaning - item 021,RET,Goods for resale,Household cleaning,each,SUP0041,
+R11-022,Household cleaning - item 022,RET,Goods for resale,Household cleaning,each,SUP0042,
+R11-023,Household cleaning - item 023,RET,Goods for resale,Household cleaning,each,SUP0042,
+R11-024,Household cleaning - item 024,RET,Goods for resale,Household cleaning,each,SUP0042,
+R11-025,Household cleaning - item 025,RET,Goods for resale,Household cleaning,each,SUP0044,
+R11-026,Household cleaning - item 026,RET,Goods for resale,Household cleaning,each,SUP0044,
+R11-027,Household cleaning - item 027,RET,Goods for resale,Household cleaning,each,SUP0044,
+R11-028,Household cleaning - item 028,RET,Goods for resale,Household cleaning,each,SUP0043,
+R11-029,Household cleaning - item 029,RET,Goods for resale,Household cleaning,each,SUP0044,
+R11-030,Household cleaning - item 030,RET,Goods for resale,Household cleaning,each,SUP0044,
+R11-031,Household cleaning - item 031,RET,Goods for resale,Household cleaning,each,SUP0041,
+R11-032,Household cleaning - item 032,RET,Goods for resale,Household cleaning,each,SUP0041,
+R11-033,Household cleaning - item 033,RET,Goods for resale,Household cleaning,each,SUP0042,
+R11-034,Household cleaning - item 034,RET,Goods for resale,Household cleaning,each,SUP0043,
+R11-035,Household cleaning - item 035,RET,Goods for resale,Household cleaning,each,SUP0042,
+R11-036,Household cleaning - item 036,RET,Goods for resale,Household cleaning,each,SUP0041,
+R11-037,Household cleaning - item 037,RET,Goods for resale,Household cleaning,each,SUP0044,
+R11-038,Household cleaning - item 038,RET,Goods for resale,Household cleaning,each,SUP0041,
+R11-039,Household cleaning - item 039,RET,Goods for resale,Household cleaning,each,SUP0042,
+R11-040,Household cleaning - item 040,RET,Goods for resale,Household cleaning,each,SUP0042,
+R12-001,Personal care - item 001,RET,Goods for resale,Personal care,each,SUP0046,
+R12-002,Personal care - item 002,RET,Goods for resale,Personal care,each,SUP0048,
+R12-003,Personal care - item 003,RET,Goods for resale,Personal care,each,SUP0046,
+R12-004,Personal care - item 004,RET,Goods for resale,Personal care,each,SUP0048,
+R12-005,Personal care - item 005,RET,Goods for resale,Personal care,each,SUP0048,
+R12-006,Personal care - item 006,RET,Goods for resale,Personal care,each,SUP0048,
+R12-007,Personal care - item 007,RET,Goods for resale,Personal care,each,SUP0046,
+R12-008,Personal care - item 008,RET,Goods for resale,Personal care,each,SUP0046,
+R12-009,Personal care - item 009,RET,Goods for resale,Personal care,each,SUP0048,
+R12-010,Personal care - item 010,RET,Goods for resale,Personal care,each,SUP0048,
+R12-011,Personal care - item 011,RET,Goods for resale,Personal care,each,SUP0048,
+R12-012,Personal care - item 012,RET,Goods for resale,Personal care,each,SUP0046,
+R12-013,Personal care - item 013,RET,Goods for resale,Personal care,each,SUP0046,
+R12-014,Personal care - item 014,RET,Goods for resale,Personal care,each,SUP0048,
+R12-015,Personal care - item 015,RET,Goods for resale,Personal care,each,SUP0046,
+R12-016,Personal care - item 016,RET,Goods for resale,Personal care,each,SUP0046,
+R12-017,Personal care - item 017,RET,Goods for resale,Personal care,each,SUP0048,
+R12-018,Personal care - item 018,RET,Goods for resale,Personal care,each,SUP0046,
+R12-019,Personal care - item 019,RET,Goods for resale,Personal care,each,SUP0048,
+R12-020,Personal care - item 020,RET,Goods for resale,Personal care,each,SUP0048,
+R12-021,Personal care - item 021,RET,Goods for resale,Personal care,each,SUP0048,
+R12-022,Personal care - item 022,RET,Goods for resale,Personal care,each,SUP0046,
+R12-023,Personal care - item 023,RET,Goods for resale,Personal care,each,SUP0046,
+R12-024,Personal care - item 024,RET,Goods for resale,Personal care,each,SUP0046,
+R12-025,Personal care - item 025,RET,Goods for resale,Personal care,each,SUP0046,
+R12-026,Personal care - item 026,RET,Goods for resale,Personal care,each,SUP0048,
+R12-027,Personal care - item 027,RET,Goods for resale,Personal care,each,SUP0046,
+R12-028,Personal care - item 028,RET,Goods for resale,Personal care,each,SUP0046,
+R12-029,Personal care - item 029,RET,Goods for resale,Personal care,each,SUP0046,
+R12-030,Personal care - item 030,RET,Goods for resale,Personal care,each,SUP0048,
+R12-031,Personal care - item 031,RET,Goods for resale,Personal care,each,SUP0046,
+R12-032,Personal care - item 032,RET,Goods for resale,Personal care,each,SUP0048,
+R12-033,Personal care - item 033,RET,Goods for resale,Personal care,each,SUP0046,
+R12-034,Personal care - item 034,RET,Goods for resale,Personal care,each,SUP0048,
+R12-035,Personal care - item 035,RET,Goods for resale,Personal care,each,SUP0048,
+R12-036,Personal care - item 036,RET,Goods for resale,Personal care,each,SUP0046,
+R12-037,Personal care - item 037,RET,Goods for resale,Personal care,each,SUP0046,
+R12-038,Personal care - item 038,RET,Goods for resale,Personal care,each,SUP0048,
+R12-039,Personal care - item 039,RET,Goods for resale,Personal care,each,SUP0048,
+R12-040,Personal care - item 040,RET,Goods for resale,Personal care,each,SUP0048,
+R13-001,Baby care - item 001,RET,Goods for resale,Baby care,each,SUP0051,
+R13-002,Baby care - item 002,RET,Goods for resale,Baby care,each,SUP0051,
+R13-003,Baby care - item 003,RET,Goods for resale,Baby care,each,SUP0051,
+R13-004,Baby care - item 004,RET,Goods for resale,Baby care,each,SUP0051,
+R13-005,Baby care - item 005,RET,Goods for resale,Baby care,each,SUP0051,
+R13-006,Baby care - item 006,RET,Goods for resale,Baby care,each,SUP0051,
+R13-007,Baby care - item 007,RET,Goods for resale,Baby care,each,SUP0051,
+R13-008,Baby care - item 008,RET,Goods for resale,Baby care,each,SUP0050,
+R13-009,Baby care - item 009,RET,Goods for resale,Baby care,each,SUP0051,
+R13-010,Baby care - item 010,RET,Goods for resale,Baby care,each,SUP0051,
+R13-011,Baby care - item 011,RET,Goods for resale,Baby care,each,SUP0051,
+R13-012,Baby care - item 012,RET,Goods for resale,Baby care,each,SUP0050,
+R13-013,Baby care - item 013,RET,Goods for resale,Baby care,each,SUP0051,
+R13-014,Baby care - item 014,RET,Goods for resale,Baby care,each,SUP0051,
+R13-015,Baby care - item 015,RET,Goods for resale,Baby care,each,SUP0051,
+R13-016,Baby care - item 016,RET,Goods for resale,Baby care,each,SUP0051,
+R13-017,Baby care - item 017,RET,Goods for resale,Baby care,each,SUP0051,
+R13-018,Baby care - item 018,RET,Goods for resale,Baby care,each,SUP0051,
+R13-019,Baby care - item 019,RET,Goods for resale,Baby care,each,SUP0051,
+R13-020,Baby care - item 020,RET,Goods for resale,Baby care,each,SUP0050,
+R13-021,Baby care - item 021,RET,Goods for resale,Baby care,each,SUP0051,
+R13-022,Baby care - item 022,RET,Goods for resale,Baby care,each,SUP0051,
+R13-023,Baby care - item 023,RET,Goods for resale,Baby care,each,SUP0051,
+R13-024,Baby care - item 024,RET,Goods for resale,Baby care,each,SUP0051,
+R13-025,Baby care - item 025,RET,Goods for resale,Baby care,each,SUP0051,
+R13-026,Baby care - item 026,RET,Goods for resale,Baby care,each,SUP0051,
+R13-027,Baby care - item 027,RET,Goods for resale,Baby care,each,SUP0051,
+R13-028,Baby care - item 028,RET,Goods for resale,Baby care,each,SUP0051,
+R13-029,Baby care - item 029,RET,Goods for resale,Baby care,each,SUP0051,
+R13-030,Baby care - item 030,RET,Goods for resale,Baby care,each,SUP0051,
+R13-031,Baby care - item 031,RET,Goods for resale,Baby care,each,SUP0051,
+R13-032,Baby care - item 032,RET,Goods for resale,Baby care,each,SUP0051,
+R13-033,Baby care - item 033,RET,Goods for resale,Baby care,each,SUP0051,
+R13-034,Baby care - item 034,RET,Goods for resale,Baby care,each,SUP0051,
+R13-035,Baby care - item 035,RET,Goods for resale,Baby care,each,SUP0051,
+R13-036,Baby care - item 036,RET,Goods for resale,Baby care,each,SUP0051,
+R13-037,Baby care - item 037,RET,Goods for resale,Baby care,each,SUP0051,
+R13-038,Baby care - item 038,RET,Goods for resale,Baby care,each,SUP0051,
+R13-039,Baby care - item 039,RET,Goods for resale,Baby care,each,SUP0051,
+R13-040,Baby care - item 040,RET,Goods for resale,Baby care,each,SUP0051,
+R14-001,Home and kitchen - item 001,RET,Goods for resale,Home and kitchen,each,SUP0055,
+R14-002,Home and kitchen - item 002,RET,Goods for resale,Home and kitchen,each,SUP0053,
+R14-003,Home and kitchen - item 003,RET,Goods for resale,Home and kitchen,each,SUP0053,
+R14-004,Home and kitchen - item 004,RET,Goods for resale,Home and kitchen,each,SUP0056,
+R14-005,Home and kitchen - item 005,RET,Goods for resale,Home and kitchen,each,SUP0053,
+R14-006,Home and kitchen - item 006,RET,Goods for resale,Home and kitchen,each,SUP0053,
+R14-007,Home and kitchen - item 007,RET,Goods for resale,Home and kitchen,each,SUP0053,
+R14-008,Home and kitchen - item 008,RET,Goods for resale,Home and kitchen,each,SUP0056,
+R14-009,Home and kitchen - item 009,RET,Goods for resale,Home and kitchen,each,SUP0053,
+R14-010,Home and kitchen - item 010,RET,Goods for resale,Home and kitchen,each,SUP0055,
+R14-011,Home and kitchen - item 011,RET,Goods for resale,Home and kitchen,each,SUP0056,
+R14-012,Home and kitchen - item 012,RET,Goods for resale,Home and kitchen,each,SUP0056,
+R14-013,Home and kitchen - item 013,RET,Goods for resale,Home and kitchen,each,SUP0056,
+R14-014,Home and kitchen - item 014,RET,Goods for resale,Home and kitchen,each,SUP0056,
+R14-015,Home and kitchen - item 015,RET,Goods for resale,Home and kitchen,each,SUP0056,
+R14-016,Home and kitchen - item 016,RET,Goods for resale,Home and kitchen,each,SUP0056,
+R14-017,Home and kitchen - item 017,RET,Goods for resale,Home and kitchen,each,SUP0056,
+R14-018,Home and kitchen - item 018,RET,Goods for resale,Home and kitchen,each,SUP0053,
+R14-019,Home and kitchen - item 019,RET,Goods for resale,Home and kitchen,each,SUP0056,
+R14-020,Home and kitchen - item 020,RET,Goods for resale,Home and kitchen,each,SUP0056,
+R14-021,Home and kitchen - item 021,RET,Goods for resale,Home and kitchen,each,SUP0055,
+R14-022,Home and kitchen - item 022,RET,Goods for resale,Home and kitchen,each,SUP0053,
+R14-023,Home and kitchen - item 023,RET,Goods for resale,Home and kitchen,each,SUP0055,
+R14-024,Home and kitchen - item 024,RET,Goods for resale,Home and kitchen,each,SUP0053,
+R14-025,Home and kitchen - item 025,RET,Goods for resale,Home and kitchen,each,SUP0055,
+R14-026,Home and kitchen - item 026,RET,Goods for resale,Home and kitchen,each,SUP0055,
+R14-027,Home and kitchen - item 027,RET,Goods for resale,Home and kitchen,each,SUP0056,
+R14-028,Home and kitchen - item 028,RET,Goods for resale,Home and kitchen,each,SUP0055,
+R14-029,Home and kitchen - item 029,RET,Goods for resale,Home and kitchen,each,SUP0055,
+R14-030,Home and kitchen - item 030,RET,Goods for resale,Home and kitchen,each,SUP0056,
+R14-031,Home and kitchen - item 031,RET,Goods for resale,Home and kitchen,each,SUP0056,
+R14-032,Home and kitchen - item 032,RET,Goods for resale,Home and kitchen,each,SUP0056,
+R14-033,Home and kitchen - item 033,RET,Goods for resale,Home and kitchen,each,SUP0056,
+R14-034,Home and kitchen - item 034,RET,Goods for resale,Home and kitchen,each,SUP0056,
+R14-035,Home and kitchen - item 035,RET,Goods for resale,Home and kitchen,each,SUP0056,
+R14-036,Home and kitchen - item 036,RET,Goods for resale,Home and kitchen,each,SUP0056,
+R14-037,Home and kitchen - item 037,RET,Goods for resale,Home and kitchen,each,SUP0055,
+R14-038,Home and kitchen - item 038,RET,Goods for resale,Home and kitchen,each,SUP0053,
+R14-039,Home and kitchen - item 039,RET,Goods for resale,Home and kitchen,each,SUP0056,
+R14-040,Home and kitchen - item 040,RET,Goods for resale,Home and kitchen,each,SUP0055,
+R15-001,Electronics accessories - item 001,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R15-002,Electronics accessories - item 002,RET,Goods for resale,Electronics accessories,each,SUP0060,
+R15-003,Electronics accessories - item 003,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R15-004,Electronics accessories - item 004,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R15-005,Electronics accessories - item 005,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R15-006,Electronics accessories - item 006,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R15-007,Electronics accessories - item 007,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R15-008,Electronics accessories - item 008,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R15-009,Electronics accessories - item 009,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R15-010,Electronics accessories - item 010,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R15-011,Electronics accessories - item 011,RET,Goods for resale,Electronics accessories,each,SUP0059,
+R15-012,Electronics accessories - item 012,RET,Goods for resale,Electronics accessories,each,SUP0059,
+R15-013,Electronics accessories - item 013,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R15-014,Electronics accessories - item 014,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R15-015,Electronics accessories - item 015,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R15-016,Electronics accessories - item 016,RET,Goods for resale,Electronics accessories,each,SUP0060,
+R15-017,Electronics accessories - item 017,RET,Goods for resale,Electronics accessories,each,SUP0059,
+R15-018,Electronics accessories - item 018,RET,Goods for resale,Electronics accessories,each,SUP0060,
+R15-019,Electronics accessories - item 019,RET,Goods for resale,Electronics accessories,each,SUP0059,
+R15-020,Electronics accessories - item 020,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R15-021,Electronics accessories - item 021,RET,Goods for resale,Electronics accessories,each,SUP0059,
+R15-022,Electronics accessories - item 022,RET,Goods for resale,Electronics accessories,each,SUP0059,
+R15-023,Electronics accessories - item 023,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R15-024,Electronics accessories - item 024,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R15-025,Electronics accessories - item 025,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R15-026,Electronics accessories - item 026,RET,Goods for resale,Electronics accessories,each,SUP0059,
+R15-027,Electronics accessories - item 027,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R15-028,Electronics accessories - item 028,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R15-029,Electronics accessories - item 029,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R15-030,Electronics accessories - item 030,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R15-031,Electronics accessories - item 031,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R15-032,Electronics accessories - item 032,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R15-033,Electronics accessories - item 033,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R15-034,Electronics accessories - item 034,RET,Goods for resale,Electronics accessories,each,SUP0059,
+R15-035,Electronics accessories - item 035,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R15-036,Electronics accessories - item 036,RET,Goods for resale,Electronics accessories,each,SUP0060,
+R15-037,Electronics accessories - item 037,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R15-038,Electronics accessories - item 038,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R15-039,Electronics accessories - item 039,RET,Goods for resale,Electronics accessories,each,SUP0059,
+R15-040,Electronics accessories - item 040,RET,Goods for resale,Electronics accessories,each,SUP0057,
+R16-001,Seasonal and gifts - item 001,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-002,Seasonal and gifts - item 002,RET,Goods for resale,Seasonal and gifts,each,SUP0063,
+R16-003,Seasonal and gifts - item 003,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-004,Seasonal and gifts - item 004,RET,Goods for resale,Seasonal and gifts,each,SUP0062,
+R16-005,Seasonal and gifts - item 005,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-006,Seasonal and gifts - item 006,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-007,Seasonal and gifts - item 007,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-008,Seasonal and gifts - item 008,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-009,Seasonal and gifts - item 009,RET,Goods for resale,Seasonal and gifts,each,SUP0063,
+R16-010,Seasonal and gifts - item 010,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-011,Seasonal and gifts - item 011,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-012,Seasonal and gifts - item 012,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-013,Seasonal and gifts - item 013,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-014,Seasonal and gifts - item 014,RET,Goods for resale,Seasonal and gifts,each,SUP0062,
+R16-015,Seasonal and gifts - item 015,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-016,Seasonal and gifts - item 016,RET,Goods for resale,Seasonal and gifts,each,SUP0062,
+R16-017,Seasonal and gifts - item 017,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-018,Seasonal and gifts - item 018,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-019,Seasonal and gifts - item 019,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-020,Seasonal and gifts - item 020,RET,Goods for resale,Seasonal and gifts,each,SUP0063,
+R16-021,Seasonal and gifts - item 021,RET,Goods for resale,Seasonal and gifts,each,SUP0062,
+R16-022,Seasonal and gifts - item 022,RET,Goods for resale,Seasonal and gifts,each,SUP0062,
+R16-023,Seasonal and gifts - item 023,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-024,Seasonal and gifts - item 024,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-025,Seasonal and gifts - item 025,RET,Goods for resale,Seasonal and gifts,each,SUP0062,
+R16-026,Seasonal and gifts - item 026,RET,Goods for resale,Seasonal and gifts,each,SUP0062,
+R16-027,Seasonal and gifts - item 027,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-028,Seasonal and gifts - item 028,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-029,Seasonal and gifts - item 029,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-030,Seasonal and gifts - item 030,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-031,Seasonal and gifts - item 031,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-032,Seasonal and gifts - item 032,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-033,Seasonal and gifts - item 033,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-034,Seasonal and gifts - item 034,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-035,Seasonal and gifts - item 035,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-036,Seasonal and gifts - item 036,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-037,Seasonal and gifts - item 037,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-038,Seasonal and gifts - item 038,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+R16-039,Seasonal and gifts - item 039,RET,Goods for resale,Seasonal and gifts,each,SUP0062,
+R16-040,Seasonal and gifts - item 040,RET,Goods for resale,Seasonal and gifts,each,SUP0061,
+M01-01,HDPE pellets,MFG,Raw material,Resins and polymers,kg,SUP0066,
+M01-02,PP pellets,MFG,Raw material,Resins and polymers,kg,SUP0066,
+M01-03,PET flakes,MFG,Raw material,Resins and polymers,kg,SUP0066,
+M02-01,SLES 70%,MFG,Raw material,Surfactants,kg,SUP0068,
+M02-02,LABSA,MFG,Raw material,Surfactants,kg,SUP0068,
+M02-03,Cocamidopropyl betaine,MFG,Raw material,Surfactants,kg,SUP0068,
+M03-01,Virgin pulp,MFG,Raw material,Pulp and paper,kg,SUP0071,
+M03-02,Recycled pulp,MFG,Raw material,Pulp and paper,kg,SUP0071,
+M03-03,Tissue parent roll,MFG,Raw material,Pulp and paper,kg,SUP0071,
+M04-01,Aluminium sheet,MFG,Raw material,Steel and aluminium,kg,SUP0075,
+M04-02,Stainless steel coil,MFG,Raw material,Steel and aluminium,kg,SUP0075,
+M04-03,Tin plate,MFG,Raw material,Steel and aluminium,kg,SUP0075,
+M05-01,Shrink film,MFG,Raw material,Packaging materials,kg,SUP0078,
+M05-02,Labels,MFG,Raw material,Packaging materials,1000 pcs,SUP0079,
+M05-03,Caps and closures,MFG,Raw material,Packaging materials,1000 pcs,SUP0079,
+M06-01,Floral fragrance,MFG,Raw material,Fragrances,kg,SUP0082,
+M06-02,Citrus fragrance,MFG,Raw material,Fragrances,kg,SUP0081,
+M06-03,Fresh linen fragrance,MFG,Raw material,Fragrances,kg,SUP0082,
+M07-01,Caustic soda,MFG,Raw material,Chemicals,kg,SUP0084,
+M07-02,Sodium carbonate,MFG,Raw material,Chemicals,kg,SUP0083,
+M07-03,Preservative blend,MFG,Raw material,Chemicals,kg,SUP0085,
+M08-01,Shipping carton 5-ply,MFG,Raw material,Cartons,pcs,SUP0088,
+M08-02,Display carton,MFG,Raw material,Cartons,pcs,SUP0088,
+M08-03,Divider insert,MFG,Raw material,Cartons,pcs,SUP0087,
+FG00-01,Multi-surface cleaner 1L,MFG,Finished goods,Household cleaners,case,,
+FG00-02,Glass cleaner 750ml,MFG,Finished goods,Household cleaners,case,,
+FG00-03,Floor cleaner 5L,MFG,Finished goods,Household cleaners,case,,
+FG01-01,Shampoo 400ml,MFG,Finished goods,Personal care products,case,,
+FG01-02,Body wash 500ml,MFG,Finished goods,Personal care products,case,,
+FG01-03,Hand wash 300ml,MFG,Finished goods,Personal care products,case,,
+FG02-01,Food container set,MFG,Finished goods,Kitchenware,case,,
+FG02-02,Cutting board,MFG,Finished goods,Kitchenware,case,,
+FG02-03,Storage jar 2L,MFG,Finished goods,Kitchenware,case,,
+FG03-01,HDPE jerrycan 20L,MFG,Finished goods,Plastic containers,case,,
+FG03-02,PET bottle 1.5L case,MFG,Finished goods,Plastic containers,case,,
+FG03-03,Industrial drum 200L,MFG,Finished goods,Plastic containers,case,,
+FG04-01,Paper towel 2-ply case,MFG,Finished goods,Paper products,case,,
+FG04-02,Tissue box 150,MFG,Finished goods,Paper products,case,,
+FG04-03,Kraft paper roll,MFG,Finished goods,Paper products,case,,
+FG05-01,Laundry powder 3kg,MFG,Finished goods,Laundry products,case,,
+FG05-02,Liquid detergent 3L,MFG,Finished goods,Laundry products,case,,
+FG05-03,Fabric softener 2L,MFG,Finished goods,Laundry products,case,,
+FG06-01,Baby wipes 80s,MFG,Finished goods,Baby care products,case,,
+FG06-02,Baby shampoo 300ml,MFG,Finished goods,Baby care products,case,,
+FG06-03,Nappy cream 100g,MFG,Finished goods,Baby care products,case,,
+FG07-01,Degreaser 25L,MFG,Finished goods,Industrial supplies,case,,
+FG07-02,Floor sealant 20L,MFG,Finished goods,Industrial supplies,case,,
+FG07-03,Industrial wipes roll,MFG,Finished goods,Industrial supplies,case,,

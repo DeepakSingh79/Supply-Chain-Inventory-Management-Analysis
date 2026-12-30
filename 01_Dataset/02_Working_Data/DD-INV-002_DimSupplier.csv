@@ -1,0 +1,58 @@
+SupplierCode,SupplierName,Category,Country,PaymentTermsDays
+SUP0001,Gulf Packaging LLC 001,Fresh produce,Turkey,30
+SUP0002,Falcon Packaging LLC 002,Fresh produce,United Arab Emirates,45
+SUP0004,Pearl Distribution LLC 004,Fresh produce,China,60
+SUP0006,Liwa Trading LLC 006,Meat and poultry,United Arab Emirates,30
+SUP0009,Pearl Enterprises LLC 009,Dairy and eggs,United Arab Emirates,30
+SUP0010,Hatta Packaging LLC 010,Dairy and eggs,India,60
+SUP0011,Liwa Enterprises LLC 011,Dairy and eggs,United Arab Emirates,60
+SUP0013,Atlas Supplies LLC 013,Bakery,United Arab Emirates,45
+SUP0014,Crescent Distribution LLC 014,Bakery,United Arab Emirates,60
+SUP0015,Zayed Packaging LLC 015,Bakery,United Arab Emirates,30
+SUP0016,Horizon General Trading LLC 016,Bakery,China,45
+SUP0019,Liwa Industries LLC 019,Frozen food,United Arab Emirates,30
+SUP0020,Jebel Packaging LLC 020,Frozen food,China,30
+SUP0021,Atlas Foods LLC 021,Rice and staples,United Arab Emirates,45
+SUP0024,Liwa Enterprises LLC 024,Rice and staples,China,45
+SUP0026,Sahara Services LLC 026,Canned and packaged,United Arab Emirates,30
+SUP0028,Marina Packaging LLC 028,Canned and packaged,United Arab Emirates,30
+SUP0029,Al Noor Logistics LLC 029,Beverages,United Arab Emirates,45
+SUP0031,Pearl Supplies LLC 031,Beverages,India,30
+SUP0032,Zayed Services LLC 032,Beverages,Turkey,45
+SUP0033,Jebel Logistics LLC 033,Snacks and confectionery,China,60
+SUP0034,Delta Packaging LLC 034,Snacks and confectionery,China,30
+SUP0035,Marina Packaging LLC 035,Snacks and confectionery,Turkey,45
+SUP0036,Oasis Services LLC 036,Snacks and confectionery,United Arab Emirates,30
+SUP0038,Oasis Distribution LLC 038,Breakfast and spreads,China,30
+SUP0039,Palm Logistics LLC 039,Breakfast and spreads,United Arab Emirates,45
+SUP0040,Pearl Distribution LLC 040,Breakfast and spreads,United Arab Emirates,60
+SUP0041,Falcon Supplies LLC 041,Household cleaning,United Arab Emirates,60
+SUP0042,Liwa Supplies LLC 042,Household cleaning,United Arab Emirates,60
+SUP0043,Zayed Supplies LLC 043,Household cleaning,United Arab Emirates,30
+SUP0044,Sahara Supplies LLC 044,Household cleaning,United Arab Emirates,30
+SUP0046,Zayed Industries LLC 046,Personal care,Saudi Arabia,30
+SUP0048,Emirates Enterprises LLC 048,Personal care,United Arab Emirates,45
+SUP0050,Emirates Logistics LLC 050,Baby care,United Arab Emirates,60
+SUP0051,Delta General Trading LLC 051,Baby care,United Arab Emirates,30
+SUP0053,Delta Logistics LLC 053,Home and kitchen,United Arab Emirates,30
+SUP0055,Al Noor Trading LLC 055,Home and kitchen,China,45
+SUP0056,Emirates Packaging LLC 056,Home and kitchen,China,45
+SUP0057,Palm Services LLC 057,Electronics accessories,United Arab Emirates,60
+SUP0059,Noon Trading LLC 059,Electronics accessories,United Arab Emirates,30
+SUP0060,Noon Distribution LLC 060,Electronics accessories,United Arab Emirates,45
+SUP0061,Gulf Logistics LLC 061,Seasonal and gifts,India,60
+SUP0062,Marina Trading LLC 062,Seasonal and gifts,United Arab Emirates,45
+SUP0063,Crescent Logistics LLC 063,Seasonal and gifts,United Arab Emirates,30
+SUP0066,Barakah Logistics LLC 066,Resins and polymers,United Arab Emirates,60
+SUP0068,Delta Distribution LLC 068,Surfactants,United Arab Emirates,30
+SUP0071,Arabian Services LLC 071,Pulp and paper,United Arab Emirates,30
+SUP0075,Jebel Services LLC 075,Steel and aluminium,United Arab Emirates,30
+SUP0078,Barakah Enterprises LLC 078,Packaging materials,United Arab Emirates,45
+SUP0079,Oasis Foods LLC 079,Packaging materials,China,30
+SUP0081,Delta Trading LLC 081,Fragrances,United Arab Emirates,30
+SUP0082,Pearl Enterprises LLC 082,Fragrances,India,45
+SUP0083,Palm Packaging LLC 083,Chemicals,United Arab Emirates,45
+SUP0084,Horizon Services LLC 084,Chemicals,India,45
+SUP0085,Zayed Foods LLC 085,Chemicals,United Arab Emirates,45
+SUP0087,Jebel Trading LLC 087,Cartons,Turkey,30
+SUP0088,Marina Industries LLC 088,Cartons,Saudi Arabia,30

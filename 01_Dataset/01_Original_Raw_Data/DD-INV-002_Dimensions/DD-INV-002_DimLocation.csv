@@ -1,0 +1,6 @@
+LocationCode,LocationName,EntityCode,LocationType,City
+RET-DC001,Distribution centre Dubai,RET,Distribution centre,Dubai
+RET-DC002,Distribution centre Abu Dhabi,RET,Distribution centre,Abu Dhabi
+MFG-PJA,Raw-material store - Jebel Ali plant,MFG,Raw-material store,Dubai
+MFG-PSH,Raw-material store - Sharjah plant,MFG,Raw-material store,Sharjah
+MFG-WH,Finished goods warehouse,MFG,Finished goods warehouse,Dubai
